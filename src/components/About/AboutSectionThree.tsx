@@ -148,6 +148,10 @@ we became on of this.so that  we can receave him  and united to him/, every thin
 አስተማሪዎችን ፤ ቀጥሎም ታምራትን፤ ማድረግን ቀጥሎም፤ የመፈወስ ስጦታን፤
 እርዳታንም ፤ የልዩ ልዩ አይነት ልሳኖችንም አድርጉዋ ይላል፡፡
 
+
+
+
+
 ኤፌሶን 12፤12 አካልም፤ አንደ ሆነ፤ ብዙም ብልቶች እንዳሉበት፤ ነገር ግን የአካል ብልቶች ሁሉ ብዙዎች ሳሉ አንድ አካል እንደሆኑለ ክርስቶስ ደግሞ እንዲህ ነዉ፤ 
 አይሁድ ብንሆን የግሪክ ሰዎችም፤ ብንሆን፤ ባርያዎችም ብንሆን፤ ጨዋዎችም ብንሆን
 እኛ ሁላችን በአንድ መንፈስ፤ አንድ አካል እንድንሆን ተጠምቀናልና፤ ሁላችንም፤ 
@@ -162,6 +166,23 @@ we became on of this.so that  we can receave him  and united to him/, every thin
 
 
 
+
+
+
+
+
+
+
+
+<br></br><br></br>
+ጄምስ 5:14-15
+ | 
+  
+
+14 ከእናንተ የታመመ ማንም ቢኖር የቤተ ክርስቲያንን
+ ሽምግሌዎች ወደ እርሱ ይጥራ፤ በጌታም ስም እርሱን ዘይት ቀብተው ይጸልዩለት።
+
+15 የእምነትም ጸሎት ድውዩን ያድናል ጌታም ያስነሣዋል፤ ኃጢአትንም ሠርቶ እንደ ሆነ ይሰረይለታል።
 <br></br><br></br>
 በቤተክርስትያናች መጻፍ ቅዱስን ይሄ ትክክለኛ የእግዚአንሄር እስትንፋስ
  ያለበት መጻፍ ነው ብላ የሰጠችን ናት፡፡በመጻፍቅዱሱ ዉስጥ
@@ -590,6 +611,42 @@ In Epistle to the Philadelphians (4:1), he said:
                     ከዚያም ወይ ተገኝታ፤መጽሃፍ ቅዱስን እያነበበች፤ ‹‹ይህ ማለት እንዲህ ይሆናል በሚል ግምት የመጽሃፍ ቅዱስን ቃል የምትቶሮጉም አይደለችም፤ የማይለወጥ
                   አስተምሀሮና፤ የማይቁዋረጥ የክህነት ቅብብሎሽ ከ ቅዱስ ጼጥሮስ እስከ አባ ማትያስ ድረስ ያላት ቤተክርስትያን ናት፡፡
                   ትልቅነት ለኛ በሃዋርያት ትምህርት ላይ ጸንቶ መኖር ነዉ፡፡ሃዋርያት በተግባር የተቀበሉትን አስተምህሮ ማስቀጠል ነዉ
+
+<br></br><br></br>
+
+<br></br><br></br>
+ፕሪስት ባይተር የሚባሉ ዝም ብለው የተሰበሰቡ ሽማግሌዎች ሳይሆኑ በሃዋርያት በነ ቅዱስ ጳውሎስ በ እጅ ጭነት የተመረጡ ናቸው
+A presbyteros was a man ordained by the apostles or bishops.  how do i know
+
+<br></br>
+Acts 14:23
+
+“Paul and Barnabas appointed(ειροτονήσαντες (cheirotonēsantes) to lay hands on) presbyterous (elders) for them in every church, 
+with prayer and fasting they committed them to the Lord.” 
+
+
+<br></br><br></br>
+Acts 14:23 
+– “Paul and Barnabas appointed presbyterous (elders) for them in every church.”
+
+Titus 1:5 – “Appoint presbyterous in every city.”
+
+James 5:14 – “Let him call for the presbyterous of the church to pray over him.”
+
+<br></br><br></br>
+
+1ኛ የጴጥሮስ መልእክት 5 Amharic NT
+1እንግዲህ እኔ፥ ከእነርሱ ጋር ሽማግሌ የክርስቶስም መከራ ምስክር ደግሞም ሊገለጥ ካለው ክብር ተካፋይ የሆንሁ፥ በመካከላቸው ያሉትን ሽማግሌዎች እመክራቸዋለሁ፤ 2በእናንተ ዘንድ ያለውን የእግዚአብሔርን መንጋ ጠብቁ፤ እንደ እግዚአብሔር ፈቃድ በውድ እንጂ በግድ ሳይሆን፥ በበጎ ፈቃድ እንጂ መጥፎውን ረብ በመመኘት ሳይሆን ጐብኙት፤ 3ለመንጋው ምሳሌ ሁኑ እንጂ ማኅበሮቻችሁን በኃይል አትግዙ፤ 4የእረኞችም አለቃ በሚገለጥበት ጊዜ የማያልፈውን የክብርን አክሊል ትቀበላላችሁ።
+<br></br><br></br>
+5እንዲሁም፥ ጐበዞች ሆይ፥ ለሽማግሌዎች ተገዙ፤ ሁላችሁም እርስ በርሳችሁ እየተዋረዳችሁ ትሕትናን እንደ ልብስ ታጠቁ፥ እግዚአብሔር ትዕቢተኞችን ይቃወማልና፥ ለትሑታን ግን ጸጋን ይሰጣል።
+<br></br>
+“Likewise, you younger ones, be subject to the presbyters; and all of you clothe yourselves with humility toward one another, for God resists the proud but gives grace to the humble.”
+
+<br></br><br></br>
+He writes (1 Clement 42:1–3):
+
+“Let us honour the elders who rule well, with great fear; for they are charged with the oversight of the Church of God. They who toil in word and doctrine are worthy of double honour, especially those who have laboured in the word and in teaching.”
+
 
                 </p>
                 <h5 >---- 4ኛ አዲስ ቃል ኪዳን፡-

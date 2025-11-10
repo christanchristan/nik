@@ -519,6 +519,33 @@ Sunan abi dawud 4718 <br></br>
  
                 </h3>
                 <p className="text-base font-medium leading-relaxed text-body-color sm:text-lg sm:leading-relaxed">
+                  ጌታ ቪሽኑ ፪ት እጆ በቀኝ ነዉ
+                  Example : Lord Vishnu (Dashavatara idols)
+
+In some Dashavatara statues (where multiple arms hold different weapons — chakra, conch, mace, lotus), the sculptor arranges them all on one side, so it visually appears as if two right hands extend from the same shoulder.
+                  
+
+<div>
+      <h1></h1>
+      <Image 
+        src="/images/about/akks.PNG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+    </div>
+
+<div>
+      <h1></h1>
+      <Image 
+        src="/images/about/akk.PNG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+    </div>
+
+
                     </p>
                            
                               </div>

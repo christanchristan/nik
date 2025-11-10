@@ -44,7 +44,9 @@ const AboutSectionSeven = () => {
                 <p className="text-base font-medium leading-relaxed text-body-color sm:text-lg sm:leading-relaxed">
                   <br></br>  
 መጀመርያ ማወቅ ያለብን  እኛ ከርስትያኖች፤
- የሙስሊሞች ኢሳ የእኛ ኢየሱስ ነዉ ብለን አናምንም፤ 
+ የሙስሊሞች ኢሳ የእኛ ኢየሱስ ነዉ ብለን አናምንም፤ የእኛ ኢየሱስ ትርጉሙ መድሀኒት ማለት ነዉ፡፡መድሃኒት የተባለበትም ምክንያት፤ህዝቡን ከሃጥያታቸዉ ስለሚያድናቸዉ ነዉ፤ የማት፡1-21 ህዝቡን ከሃጥያታቸዉ ያድናቸዋልና መድሃኒት (ኢየሱስ ) ትይዋለሽ ይላል፤ ሶ ህዝቡን ከሃጥያታቸዉ ስለሚያድናቸዉ መድሃኒት ከተባለ፤እንዴት ሆኖ ነዉ ህዝቡን ከሃትያታቸዉ ያዳናቸዉ ስንል ፤ ለሃጥያት ስርየት ስለብዙዎች ደሙን አፍሶ ነዉ፡፡ ስለ ብዙዎች ለሃጥያት ስርየት የሚፈሰዉ የሃዲስኪዳን ሰሜ ይሄ ነዉ ይላል፤ ዮሃ 26፡28
+ በተቃራኒዉ ግን ኢሳ ማለት ቁራን በአረበኛ እንደመዉረዱ Surah Yusuf (12:2).نَحْنُ أَنْزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَعَلَّكُمْ تَعْقِلُونَ  ኢሳ የሚለዉ ትርጉም መድሃኒት ማለት አይደለም
+ <br></br>
  በመጅሙአት ኢላሃት አላረብ ቀብለል ኢስላም በሚለዉ መጽሃፍ፤
   ኢሳ በሂማልያ በአረብ የሚመለክ፤ የጣኦት ስም እንደሆነ ይነግረናል፡፡
     ሙሃመድ ስሙን ከዚህ ይወሰደዉ አይዉሰደዉ አናዉቅም፡፡ 
@@ -54,13 +56,97 @@ const AboutSectionSeven = () => {
   ይልቁንም፤ በ ዮሃን 10፡10 ላይ ሌባዉ ሊሰርቅ ሊያርድ ፤
    ሊያጠፋ እንጂ አይመጣም እንደሚለዉ፤ ወንጌል፤ ፤ሙሃመድ
      የተወሰነዉን የወንጌል ክፍልና፤ የጌታችንን 
-      ማንነት ግልብጦታል ብለን እናምናለን፡፡ በሳሂ አልቡክሃሪ 5917
+      ማንነት ግልብጦታል እንላለን፡፡ በሳሂ አልቡክሃሪ 5917
        አን ነቢዩ ፤ ሙሃመድ ከአላህ ትዛዝ ባልመጣላቸዉ ጊዜ ከመጽሃፉ 
-ሰዎች ይገለብጡ ነበረ ይለናል፤ በሙሃመድ ጊዜ፤ ማንም ሙሃመድን ለምን ከከርስትያኖች ወሰድክ ብሎት የሚጠይቀዉ የለም፤ ምክንያቱም፤ ሱራ 10፤94 በመጠራጠር ብሆን ፤ ከመጽሃፉ ሰዎች እገለብጥ ዘንድ ታዝዣለሁ ይል ነበረ፤ 
+ሰዎች ይገለብጡ ነበረ ይለናል፤ በሙሃመድ ጊዜ፤ ማንም ሙሃመድን 
+ለምን ከከርስትያኖች ወሰድክ ብሎት የሚጠይቀዉ የለም፤ ምክንያቱም፤
+ ሱራ 10፤94 በመጠራጠር ብሆን ፤ ከመጽሃፉ ሰዎች እገለብጥ ዘንድ ታዝዣለሁ
+  ይል ነበረ፤  የሙሃመድ ጸሃፊ ሙሃመድ እኔ ከጻፍኩለት በስተቀር ምንም አያዉቅም ይል ነበረ
+
+<br></br>
+ስለዚህ ገልባጩን ከተገልባጩ ለምን እናነጻጽራለን ፤ 
+ሙሃመድ ከኛ የገለበጠዉን የመሲሁን ስቅለት እናሳያለን እንጂ<br></br>
+
+<br></br> ሱራ 19:33
+«ሰላምም በእኔ ላይ ነው፡፡ በተወለድሁ ቀን፣ በምሞትበትም ቀን፣ ሕያው ኾኜ በምቀሰቀስበትም ቀን፡፡»
+<br></br><br></br>
+
+<br></br><br></br>
+ከወንጌል የተወሰነዉን ወስዶ የራስን ሃሳብ ጨምሮ ሃይማኖትን መስረት በሙሃመድ የተጀመረ ኣይደለም 
+
+1. <br></br> ነቢይ ደምሳሽ ከመጽሃፍ ቅዱስ የተወሰነዉን 
+ፓርት ገልብጦ የራሱ አስመስሎ እንደሚያቀርበዉ ወይም እንደ ቮለቸር
+ 📜 Context of VoltaireVoltaire (1694–1778) was a French Enlightenment writer and philosopher.He admired moral wisdom and human reason, but he rejected the divine authority of the Bible.Despite this, he often used moral truths that were originally from Scripture, especially from the books of Proverbs and Ecclesiastes, because they were concise, practical, and universally recognized.🔍 The Example: “A soft answer turns away wrath”Original ScriptureProverbs 15:1 (KJV):“A soft answer turneth away wrath: but grievous words stir up anger.”This is a clear biblical principle about gentleness in speech.Voltaire’s VersionHe might restate it as:“A gentle reply calms the storm of anger.”He paraphrased it in his own words, framing it as
+ humanist moral advice, without referencing God or Scripture.
+<br></br>
+2. 1️⃣ Mormonism (Church of Jesus Christ of Latter-day Saints)
+
+Founder: Joseph Smith (1800s, USA)
+
+What they did:
+
+Accept parts of the Bible (especially Old and New Testament stories).
+
+Add “The Book of Mormon” and other writings as divine revelation.
+
+Teach doctrines not found in the Bible, e.g., humans can become gods, a pre-mortal existence.
+
+Result: A new religious system that draws on the Bible but significantly alters and adds to it.
+
+<br></br><br></br>
+
+2️⃣ Jehovah’s Witnesses
+
+Founder: Charles Taze Russell (19th century, USA)
+
+What they did:
+
+Use the Bible but reinterpret verses to deny Jesus’ divinity and reject hell.
+
+Add unique doctrines like “the 144,000” and their own interpretation of prophecy.
+
+Result: A religion that claims biblical authority but deviates from mainstream Christian teaching.
+
+
 <br></br><br></br>
 
 
-ስለዚህ ከቁራን ና ከእስልማና መመጽኃፍት የኢሳን ስቅለት አረጋግጠን ወደ  መጽሃፍቅዱስ እንደሄዳለን
+3️⃣ The Unification Church
+
+Founder: Sun Myung Moon (20th century, Korea)
+
+What they did:
+
+Use the Bible, particularly Genesis and Jesus’ teachings.
+
+Add Moon’s revelations, claiming he is the “Lord of the Second Advent.”
+
+Teach marriage and salvation doctrines outside traditional Christianity.
+
+<br></br><br></br>
+4️⃣ Christian Science
+
+Founder: Mary Baker Eddy (19th century, USA)
+
+What they did:
+
+Use the Bible for inspiration.
+
+Add the book Science and Health with Key to the Scriptures.
+
+Teach that sickness and death are illusions — a major departure from biblical teaching.
+
+<br></br><br></br>
+
+
+ከነዚህ መጠንቀቅ እንዳለብን የበግ ለምድ ለብሰው ከሚመጥባቹ ነገር ግን
+
+ ተኩላ ከሆኑ ተጠበቁ ይለናል
+
+<br></br><br></br>
+
+ስለዚህ ከቁራን ና ከእስልማና መመጽኃፍት የኢሳን ስቅለት አረጋግጠን ወደ 
+ መጽሃፍቅዱስ እንደሄዳለን
 <br></br><br></br>
 
 
